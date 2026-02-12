@@ -1,0 +1,19 @@
+# Ignore Seraph Vault
+SeraphVault/
+~/SeraphVault/
+
+# Ignore large model data
+*.gguf
+*.bin
+*.safetensors
+
+# Ignore logs
+logs/
+
+# Ignore OS junk
+.DS_Store
+Thumbs.db
+
+# Ignore Python cache (future proof)
+__pycache__/
+*.pyc
